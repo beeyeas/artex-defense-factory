@@ -1,5 +1,7 @@
 # ARTEX Defense & Detection Engineering Factory
 
+[![Architecture diagram of beeyeas/artex-defense-factory](https://gitdiagram.com/beeyeas/artex-defense-factory/diagram.png)](https://gitdiagram.com/beeyeas/artex-defense-factory?utm_source=readme&utm_medium=picture)
+
 A defensive multi-agent and policy-as-code framework engineered to detect, throttle, and prevent machine-speed autonomous offensive agents (such as ARTEX-style worker swarms) across cloud control planes, identity providers, and CI/CD repositories.
 
 ## Core Capabilities
